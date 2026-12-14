@@ -1,0 +1,227 @@
+
+/* =========================================
+   FIX TAMPILAN KATALOG KEDAI KOPI SENJA
+   ========================================= */
+
+/* Ringkasan produk */
+.catalog-overview {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+    margin: 22px 0 !important;
+}
+
+.catalog-count {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 9px !important;
+    min-width: 0 !important;
+    min-height: 112px !important;
+    padding: 19px !important;
+    border: 1px solid rgba(255,255,255,.10) !important;
+    border-radius: 14px !important;
+    background: #103b2e !important;
+}
+
+.catalog-count .count-label {
+    color: #b7ef61 !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px !important;
+}
+
+.catalog-count strong {
+    color: #fff !important;
+    font-size: 29px !important;
+    line-height: 1.2 !important;
+}
+
+.catalog-count small {
+    color: #b9cec3 !important;
+    font-size: 12px !important;
+}
+
+.catalog-alert {
+    border-color: rgba(255,170,70,.3) !important;
+}
+
+/* Filter dan pencarian */
+.catalog-toolbar {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 14px !important;
+    margin: 20px 0 !important;
+}
+
+.catalog-filters {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 9px !important;
+}
+
+.filter-chip {
+    padding: 10px 16px !important;
+    border: 1px solid rgba(255,255,255,.13) !important;
+    border-radius: 30px !important;
+    background: #103b2e !important;
+    color: #e8f2eb !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    transition: .2s ease !important;
+}
+
+.filter-chip:hover,
+.filter-chip.active {
+    background: #b7ef61 !important;
+    color: #09251c !important;
+    border-color: #b7ef61 !important;
+}
+
+.catalog-search {
+    display: flex !important;
+    align-items: center !important;
+    gap: 9px !important;
+    width: 250px !important;
+    max-width: 100% !important;
+    padding: 10px 14px !important;
+    border: 1px solid rgba(255,255,255,.15) !important;
+    border-radius: 30px !important;
+    background: #103b2e !important;
+}
+
+.catalog-search input {
+    width: 100% !important;
+    min-width: 0 !important;
+    border: 0 !important;
+    outline: none !important;
+    background: transparent !important;
+    color: white !important;
+    font-size: 12px !important;
+}
+
+/* Judul katalog */
+.catalog-head {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 18px !important;
+    margin: 25px 0 20px !important;
+}
+
+.catalog-head h1 {
+    margin: 12px 0 !important;
+}
+
+.catalog-head p {
+    margin: 0 !important;
+    line-height: 1.7 !important;
+}
+
+.catalog-add {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 11px 18px !important;
+    border-radius: 30px !important;
+    background: #b7ef61 !important;
+    color: #09251c !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+}
+
+/* Katalog produk */
+.catalog-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    align-items: stretch !important;
+    margin-top: 18px !important;
+}
+
+.product-card {
+    display: flex !important;
+    flex-direction: column !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    border-radius: 15px !important;
+}
+
+.product-photo {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    height: 210px !important;
+    min-height: 210px !important;
+    overflow: hidden !important;
+}
+
+.product-photo img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+}
+
+.product-info {
+    display: flex !important;
+    flex: 1 !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    padding: 17px !important;
+}
+
+.product-bottom {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 10px !important;
+    margin-top: 16px !important;
+}
+
+/* Responsif tablet */
+@media (max-width: 1100px) {
+    .catalog-overview {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+/* Responsif HP */
+@media (max-width: 750px) {
+    .catalog-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .catalog-toolbar {
+        align-items: stretch !important;
+    }
+
+    .catalog-search {
+        width: 100% !important;
+    }
+
+    .product-photo {
+        height: 165px !important;
+        min-height: 165px !important;
+    }
+}
+
+@media (max-width: 420px) {
+    .catalog-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
